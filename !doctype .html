@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joestar_77 — Official YouTube Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --panel: #ffffff;
+      --text: #111;
+      --muted: #555;
+      --accent: #cc0000;
+      --shadow: 0 4px 10px rgba(0,0,0,0.08);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 24px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-weight: 800;
+      font-size: 22px;
+      color: var(--accent);
+    }
+
+    .logo img {
+      height: 36px;
+      margin-right: 10px;
+    }
+
+    .subscribe-btn {
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-left: 12px;
+      transition: all 0.3s ease;
+    }
+    .subscribe-btn:hover {
+      background: #e00000;
+      transform: scale(1.05);
+    }
+
+    main {
+      padding: 30px 20px;
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .hero {
+      text-align: center;
+      background: var(--panel);
+      padding: 40px 20px;
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1rem;
+      margin: 10px 0 20px;
+    }
+
+    .counter {
+      background: #fff5f5;
+      border: 1px solid #ffcccc;
+      border-radius: 10px;
+      display: inline-block;
+      padding: 10px 20px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .video-section, .shorts-section, .comments-section {
+      background: var(--panel);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 20px;
+    }
+
+    iframe {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .shorts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .comment-box {
+      background: var(--panel);
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-family: inherit;
+    }
+
+    button {
+      background: var(--accent);
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #e00000;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube Logo">
+      Joestar_77
+    </div>
+    <a href="https://www.youtube.com/@joestar_77" target="_blank">
+      <button class="subscribe-btn">Subscribe</button>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to <span style="color:var(--accent)">Joestar_77</span></h1>
+      <p>Explore AI-powered Islamic shorts, powerful messages, and creative AI storytelling.</p>
+      <div class="counter" id="subCount">Loading subscriber count...</div>
+    </section>
+
+    <section class="video-section">
+      <h2>🎥 Latest Uploads</h2>
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=joestar_77" allowfullscreen></iframe>
+    </section>
+
+    <section class="shorts-section">
+      <h2>🔥 Popular Shorts</h2>
+      <div class="shorts-grid">
+        <iframe src="https://www.youtube.com/embed/3f_khH888cs" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/VJYEwhkDH54" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/bxyeyY9-Rm8" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="comments-section">
+      <h2>💬 Leave a Comment</h2>
+      <div class="comment-box">
+        <form id="commentForm">
+          <input type="text" id="name" placeholder="Your name (optional)">
+          <textarea id="message" placeholder="Write a comment..." required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+        <div id="commentList" style="margin-top:12px;text-align:left"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Joestar_77 | Created with ❤️ by Kaif
+  </footer>
+
+  <script>
+    // --- Comment System ---
+    const form = document.getElementById('commentForm');
+    const list = document.getElementById('commentList');
+    const KEY = 'joestar77_comments_v3';
+
+    function load() {
+      try { return JSON.parse(localStorage.getItem(KEY)) || [] } catch { return [] }
+    }
+    function save(a) { localStorage.setItem(KEY, JSON.stringify(a)) }
+    function render() {
+      const arr = load();
+      list.innerHTML = '';
+      if (!arr.length) {
+        list.innerHTML = '<p style="color:#666">No comments yet.</p>';
+        return;
+      }
+      arr.slice().reverse().forEach(c => {
+        const div = document.createElement('div');
+        div.style.marginBottom = '8px';
+        div.innerHTML = `<strong>${c.name || 'Anonymous'}</strong>: ${c.message}`;
+        list.appendChild(div);
+      });
+    }
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const message = form.message.value.trim();
+      if (!message) return;
+      const arr = load();
+      arr.push({ name, message });
+      save(arr);
+      form.reset();
+      render();
+    });
+    render();
+
+    // --- Live Subscriber Count (YouTube API required) ---
+    async function fetchSubscribers() {
+      const key = 'YOUR_API_KEY'; // replace with your YouTube Data API key
+      const channelId = 'UCv-cz5x7_ktdQ_9oHpsPihg'; // Replace with actual channel ID for joestar_77
+      try {
+        const res = await fetch(`https://www.googleapis.com/youtube/v3/channels?part=statistics&id=${channelId}&key=${key}`);
+        const data = await res.json();
+        const count = data.items[0].statistics.subscriberCount;
+        document.getElementById('subCount').textContent = `Subscribers: ${count}`;
+      } catch {
+        document.getElementById('subCount').textContent = "Subscribers: Coming soon...";
+      }
+    }
+    fetchSubscribers();
+  </script>
+</body>
+</html>
